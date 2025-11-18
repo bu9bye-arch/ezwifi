@@ -1,0 +1,141 @@
+2025-11-13 11:57:20,250 - __main__ - INFO - === WiFi密码破解器启动 ===
+2025-11-13 11:57:20,250 - __main__ - INFO - 日志文件：logs/wifi_cracker_20251113_115720.log
+2025-11-13 11:57:20,251 - __main__ - WARNING - 当前未以管理员权限运行
+2025-11-13 11:57:20,251 - wifi_scanner - INFO - WiFi扫描器初始化完成
+2025-11-13 11:57:20,252 - wifi_connector - INFO - WiFi连接器初始化完成
+2025-11-13 11:57:20,252 - __main__ - INFO - 启动GUI界面
+2025-11-13 11:57:20,314 - gui_interface - INFO - 正在扫描WiFi网络...
+2025-11-13 11:57:20,315 - wifi_scanner - INFO - 开始扫描WiFi网络...
+2025-11-13 11:57:20,315 - gui_interface - INFO - GUI界面初始化完成
+2025-11-13 11:57:20,315 - gui_interface - INFO - 启动GUI应用程序
+2025-11-13 11:57:20,424 - wifi_scanner - INFO - 扫描完成，发现 13 个WiFi网络
+2025-11-13 11:57:20,425 - gui_interface - INFO - 发现 13 个WiFi网络
+2025-11-13 11:57:23,104 - gui_interface - INFO - 选择WiFi: 一加十二
+2025-11-13 11:57:26,145 - gui_interface - INFO - 开始破解: 一加十二
+2025-11-13 11:57:26,145 - gui_interface - INFO - 已知后4位: 1234
+2025-11-13 11:57:26,147 - gui_interface - INFO - 提示: 每次尝试间隔约2秒，请耐心等待...
+2025-11-13 11:57:26,147 - wifi_connector - INFO - 尝试连接WiFi: 一加十二
+2025-11-13 11:57:26,147 - wifi_connector - INFO - SSID十六进制编码(UTF-8): E4B880E58AA0E58D81E4BA8C
+2025-11-13 11:57:26,148 - wifi_connector - INFO - WiFi配置文件已创建: 一加十二_temp.xml
+2025-11-13 11:57:26,221 - wifi_connector - INFO - 添加配置文件返回码: 0
+2025-11-13 11:57:26,221 - wifi_connector - INFO - 添加配置输出: 已将配置文件 一加十二 添加到接口 WLAN。
+2025-11-13 11:57:26,222 - wifi_connector - INFO - 配置文件添加成功
+2025-11-13 11:57:26,222 - wifi_connector - INFO - 连接前先断开现有连接...
+2025-11-13 11:57:27,334 - wifi_connector - INFO - 连接命令返回码: 0
+2025-11-13 11:57:27,334 - wifi_connector - INFO - 连接输出: 已成功完成连接请求。
+2025-11-13 11:57:27,334 - wifi_connector - INFO - 开始轮询检查连接状态，最长等待20秒
+2025-11-13 11:57:29,400 - wifi_connector - INFO - 第1次检查 (2秒): 状态: 正在验证
+2025-11-13 11:57:31,460 - wifi_connector - INFO - 第2次检查 (4秒): 状态: 正在验证
+2025-11-13 11:57:33,516 - wifi_connector - INFO - 第3次检查 (6秒): 状态: 正在验证
+2025-11-13 11:57:35,575 - wifi_connector - INFO - 第4次检查 (8秒): 状态: 正在验证
+2025-11-13 11:57:37,638 - wifi_connector - INFO - 第5次检查 (10秒): 状态: 正在验证
+2025-11-13 11:57:39,703 - wifi_connector - INFO - 第6次检查 (12秒): 状态: 正在验证
+2025-11-13 11:57:41,762 - wifi_connector - INFO - 第7次检查 (14秒): 状态: 正在验证
+2025-11-13 11:57:43,850 - wifi_connector - INFO - 第8次检查 (16秒): 状态: 正在验证
+2025-11-13 11:57:45,909 - wifi_connector - INFO - 第9次检查 (18秒): 状态: 正在验证
+2025-11-13 11:57:47,968 - wifi_connector - INFO - 第10次检查 (20秒): 状态: 正在验证
+2025-11-13 11:57:48,026 - wifi_connector - INFO - 最终检查: is_connected=False, status_msg=状态: 正在验证
+2025-11-13 11:57:48,027 - wifi_connector - INFO - 检测到正在验证状态，再等待10秒...
+2025-11-13 11:57:58,079 - wifi_connector - INFO - 验证结果: 未找到SSID信息
+2025-11-13 11:57:58,079 - wifi_connector - ERROR - 密码错误，连接超时: 未找到SSID信息
+2025-11-13 11:57:58,079 - wifi_connector - INFO - 临时文件已清理: 一加十二_temp.xml
+2025-11-13 11:57:58,080 - wifi_connector - INFO - 断开WiFi连接
+2025-11-13 11:57:58,131 - wifi_connector - INFO - 已断开连接
+2025-11-13 11:58:00,132 - wifi_connector - INFO - 尝试连接WiFi: 一加十二
+2025-11-13 11:58:00,132 - wifi_connector - INFO - SSID十六进制编码(UTF-8): E4B880E58AA0E58D81E4BA8C
+2025-11-13 11:58:00,133 - wifi_connector - INFO - WiFi配置文件已创建: 一加十二_temp.xml
+2025-11-13 11:58:00,198 - wifi_connector - INFO - 添加配置文件返回码: 0
+2025-11-13 11:58:00,198 - wifi_connector - INFO - 添加配置输出: 已将配置文件 一加十二 添加到接口 WLAN。
+2025-11-13 11:58:00,198 - wifi_connector - INFO - 配置文件添加成功
+2025-11-13 11:58:00,198 - wifi_connector - INFO - 连接前先断开现有连接...
+2025-11-13 11:58:01,313 - wifi_connector - INFO - 连接命令返回码: 0
+2025-11-13 11:58:01,314 - wifi_connector - INFO - 连接输出: 已成功完成连接请求。
+2025-11-13 11:58:01,314 - wifi_connector - INFO - 开始轮询检查连接状态，最长等待20秒
+2025-11-13 11:58:03,378 - wifi_connector - INFO - 第1次检查 (2秒): 状态: 正在验证
+2025-11-13 11:58:05,437 - wifi_connector - INFO - 第2次检查 (4秒): 状态: 正在验证
+2025-11-13 11:58:07,496 - wifi_connector - INFO - 第3次检查 (6秒): 状态: 正在验证
+2025-11-13 11:58:09,556 - wifi_connector - INFO - 第4次检查 (8秒): 状态: 正在验证
+2025-11-13 11:58:11,616 - wifi_connector - INFO - 第5次检查 (10秒): 状态: 正在验证
+2025-11-13 11:58:13,676 - wifi_connector - INFO - 第6次检查 (12秒): 状态: 正在验证
+2025-11-13 11:58:15,735 - wifi_connector - INFO - 第7次检查 (14秒): 状态: 正在验证
+2025-11-13 11:58:17,795 - wifi_connector - INFO - 第8次检查 (16秒): 状态: 正在验证
+2025-11-13 11:58:19,854 - wifi_connector - INFO - 第9次检查 (18秒): 状态: 正在验证
+2025-11-13 11:58:21,915 - wifi_connector - INFO - 第10次检查 (20秒): 状态: 正在验证
+2025-11-13 11:58:21,974 - wifi_connector - INFO - 最终检查: is_connected=False, status_msg=状态: 正在验证
+2025-11-13 11:58:21,974 - wifi_connector - INFO - 检测到正在验证状态，再等待10秒...
+2025-11-13 11:58:32,024 - wifi_connector - INFO - 验证结果: 未找到SSID信息
+2025-11-13 11:58:32,024 - wifi_connector - ERROR - 密码错误，连接超时: 未找到SSID信息
+2025-11-13 11:58:32,024 - wifi_connector - INFO - 临时文件已清理: 一加十二_temp.xml
+2025-11-13 11:58:32,025 - wifi_connector - INFO - 断开WiFi连接
+2025-11-13 11:58:32,073 - wifi_connector - INFO - 已断开连接
+2025-11-13 11:58:34,074 - wifi_connector - INFO - 尝试连接WiFi: 一加十二
+2025-11-13 11:58:34,074 - wifi_connector - INFO - SSID十六进制编码(UTF-8): E4B880E58AA0E58D81E4BA8C
+2025-11-13 11:58:34,074 - wifi_connector - INFO - WiFi配置文件已创建: 一加十二_temp.xml
+2025-11-13 11:58:34,141 - wifi_connector - INFO - 添加配置文件返回码: 0
+2025-11-13 11:58:34,142 - wifi_connector - INFO - 添加配置输出: 已将配置文件 一加十二 添加到接口 WLAN。
+2025-11-13 11:58:34,142 - wifi_connector - INFO - 配置文件添加成功
+2025-11-13 11:58:34,142 - wifi_connector - INFO - 连接前先断开现有连接...
+2025-11-13 11:58:35,249 - wifi_connector - INFO - 连接命令返回码: 0
+2025-11-13 11:58:35,249 - wifi_connector - INFO - 连接输出: 已成功完成连接请求。
+2025-11-13 11:58:35,250 - wifi_connector - INFO - 开始轮询检查连接状态，最长等待20秒
+2025-11-13 11:58:37,314 - wifi_connector - INFO - 第1次检查 (2秒): 状态: 正在验证
+2025-11-13 11:58:39,372 - wifi_connector - INFO - 第2次检查 (4秒): 状态: 正在验证
+2025-11-13 11:58:41,433 - wifi_connector - INFO - 第3次检查 (6秒): 状态: 正在验证
+2025-11-13 11:58:43,495 - wifi_connector - INFO - 第4次检查 (8秒): 状态: 正在验证
+2025-11-13 11:58:45,554 - wifi_connector - INFO - 第5次检查 (10秒): 状态: 正在验证
+2025-11-13 11:58:47,612 - wifi_connector - INFO - 第6次检查 (12秒): 状态: 正在验证
+2025-11-13 11:58:49,673 - wifi_connector - INFO - 第7次检查 (14秒): 状态: 正在验证
+2025-11-13 11:58:51,732 - wifi_connector - INFO - 第8次检查 (16秒): 状态: 正在验证
+2025-11-13 11:58:53,791 - wifi_connector - INFO - 第9次检查 (18秒): 状态: 正在验证
+2025-11-13 11:58:55,867 - wifi_connector - INFO - 第10次检查 (20秒): 状态: 正在验证
+2025-11-13 11:58:55,930 - wifi_connector - INFO - 最终检查: is_connected=False, status_msg=状态: 正在验证
+2025-11-13 11:58:55,930 - wifi_connector - INFO - 检测到正在验证状态，再等待10秒...
+2025-11-13 11:59:05,980 - wifi_connector - INFO - 验证结果: 未找到SSID信息
+2025-11-13 11:59:05,980 - wifi_connector - ERROR - 密码错误，连接超时: 未找到SSID信息
+2025-11-13 11:59:05,980 - wifi_connector - INFO - 临时文件已清理: 一加十二_temp.xml
+2025-11-13 11:59:05,980 - wifi_connector - INFO - 断开WiFi连接
+2025-11-13 11:59:06,031 - wifi_connector - INFO - 已断开连接
+2025-11-13 11:59:08,032 - wifi_connector - INFO - 尝试连接WiFi: 一加十二
+2025-11-13 11:59:08,032 - wifi_connector - INFO - SSID十六进制编码(UTF-8): E4B880E58AA0E58D81E4BA8C
+2025-11-13 11:59:08,033 - wifi_connector - INFO - WiFi配置文件已创建: 一加十二_temp.xml
+2025-11-13 11:59:08,099 - wifi_connector - INFO - 添加配置文件返回码: 0
+2025-11-13 11:59:08,100 - wifi_connector - INFO - 添加配置输出: 已将配置文件 一加十二 添加到接口 WLAN。
+2025-11-13 11:59:08,100 - wifi_connector - INFO - 配置文件添加成功
+2025-11-13 11:59:08,100 - wifi_connector - INFO - 连接前先断开现有连接...
+2025-11-13 11:59:09,210 - wifi_connector - INFO - 连接命令返回码: 0
+2025-11-13 11:59:09,210 - wifi_connector - INFO - 连接输出: 已成功完成连接请求。
+2025-11-13 11:59:09,210 - wifi_connector - INFO - 开始轮询检查连接状态，最长等待20秒
+2025-11-13 11:59:11,276 - wifi_connector - INFO - 第1次检查 (2秒): 状态: 正在验证
+2025-11-13 11:59:13,332 - wifi_connector - INFO - 第2次检查 (4秒): 状态: 正在验证
+2025-11-13 11:59:15,392 - wifi_connector - INFO - 第3次检查 (6秒): 状态: 正在验证
+2025-11-13 11:59:17,450 - wifi_connector - INFO - 第4次检查 (8秒): 状态: 正在验证
+2025-11-13 11:59:19,508 - wifi_connector - INFO - 第5次检查 (10秒): 状态: 正在验证
+2025-11-13 11:59:21,564 - wifi_connector - INFO - 第6次检查 (12秒): 状态: 正在验证
+2025-11-13 11:59:23,625 - wifi_connector - INFO - 第7次检查 (14秒): 状态: 正在验证
+2025-11-13 11:59:25,682 - wifi_connector - INFO - 第8次检查 (16秒): 状态: 正在验证
+2025-11-13 11:59:27,740 - wifi_connector - INFO - 第9次检查 (18秒): 状态: 正在验证
+2025-11-13 11:59:29,799 - wifi_connector - INFO - 第10次检查 (20秒): 状态: 正在验证
+2025-11-13 11:59:29,859 - wifi_connector - INFO - 最终检查: is_connected=False, status_msg=状态: 正在验证
+2025-11-13 11:59:29,859 - wifi_connector - INFO - 检测到正在验证状态，再等待10秒...
+2025-11-13 11:59:39,909 - wifi_connector - INFO - 验证结果: 未找到SSID信息
+2025-11-13 11:59:39,909 - wifi_connector - ERROR - 密码错误，连接超时: 未找到SSID信息
+2025-11-13 11:59:39,910 - wifi_connector - INFO - 临时文件已清理: 一加十二_temp.xml
+2025-11-13 11:59:39,910 - wifi_connector - INFO - 断开WiFi连接
+2025-11-13 11:59:39,959 - wifi_connector - INFO - 已断开连接
+2025-11-13 11:59:41,960 - wifi_connector - INFO - 尝试连接WiFi: 一加十二
+2025-11-13 11:59:41,960 - wifi_connector - INFO - SSID十六进制编码(UTF-8): E4B880E58AA0E58D81E4BA8C
+2025-11-13 11:59:41,960 - wifi_connector - INFO - WiFi配置文件已创建: 一加十二_temp.xml
+2025-11-13 11:59:42,022 - wifi_connector - INFO - 添加配置文件返回码: 0
+2025-11-13 11:59:42,023 - wifi_connector - INFO - 添加配置输出: 已将配置文件 一加十二 添加到接口 WLAN。
+2025-11-13 11:59:42,023 - wifi_connector - INFO - 配置文件添加成功
+2025-11-13 11:59:42,023 - wifi_connector - INFO - 连接前先断开现有连接...
+2025-11-13 11:59:43,135 - wifi_connector - INFO - 连接命令返回码: 0
+2025-11-13 11:59:43,135 - wifi_connector - INFO - 连接输出: 已成功完成连接请求。
+2025-11-13 11:59:43,136 - wifi_connector - INFO - 开始轮询检查连接状态，最长等待20秒
+2025-11-13 11:59:45,198 - wifi_connector - INFO - 第1次检查 (2秒): 已连接到: 一加十二
+2025-11-13 11:59:47,261 - wifi_connector - INFO - 第2次检查 (4秒): 已连接到: 一加十二
+2025-11-13 11:59:47,261 - wifi_connector - INFO - 成功连接到: 一加十二
+2025-11-13 11:59:47,261 - wifi_connector - INFO - 临时文件已清理: 一加十二_temp.xml
+2025-11-13 11:59:47,264 - gui_interface - INFO - ✓ 密码正确: 00041234
+2025-11-13 11:59:47,266 - gui_interface - INFO - ✓ 破解成功！密码: 00041234
+2025-11-13 12:06:33,999 - __main__ - INFO - === WiFi密码破解器正常退出 ===

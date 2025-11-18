@@ -1,0 +1,13 @@
+{
+    "cracking": {
+        "max_attempts": 10000,
+        "delay_between_attempts": 2
+    },
+    "wifi": {
+        "connection_timeout": 30
+    },
+    "ui": {
+        "window_width": 700,
+        "window_height": 550
+    }
+}
